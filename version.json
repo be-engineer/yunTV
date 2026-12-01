@@ -1,10 +1,10 @@
 {
-  "versionCode": 20261127,
-  "versionName": "1.0.20261127_0829",
-  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261127/yunTV-release-20261127.apk",
-  "changelog": "修改重播按键功能",
+  "versionCode": 20261201,
+  "versionName": "1.0.20261201_1501",
+  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261201/yunTV-release-20261201.apk",
+  "changelog": "改进失效记录处理方法,可以自动寻找替换成新播放源",
   "force": false,
-  "md5": "16be502d189197d8dc27654de9e8b67c",
-  "sha256": "547f2c13f99483e5d1491ff1f87e3eedf863c2130719fcc9f4d9d9d081db8630",
-  "sig": "ISkjManu9vSOQIDYi9jv8aiTbj7c7n5yVKCRwYOb1vsY+U+AAspOiKwgcnbKjiqXjwuPy6VHMX9CCgN5lywbebvlRETRGUMRUTMiRGhA/njqBtdmOryKTefkbYlJ47SsIrK1mzg1zBc+vxOD7ig8T7EsGC6stN2lIq4SgSYvEE3Co+REP1Oy4bfVcVIYcJddNz25hM7f5sdZRfJ4H3eaAV1GZUrK4NdyeKyK73Ys9v6m70GKHd0Z5EBCvKeZFIwh8ncgRYIDp2Cel0EDq+bt2HPiC3LFERYfA4/LfixxljUTXtD/QAWdCsVAWJFgrGc/ac6ecBSDRsvkHkgrwm4KHw=="
+  "md5": "f08d21b7bd7a40eb9bb60fe967493cc1",
+  "sha256": "40b0572cb6f5a52fab2add42770b63d8d6ba586801671b2161b07201cfeb29fb",
+  "sig": "IyG6pIG/aGKHtwIEzcsr8OM7CsQmGiJQO+gxE2s8Iv3DGer/UGds8VqO9ln3XdxR7thqmCgh6R12Ba2q8gusNcBb46cdYEy3hY7aNU/4+qxTK+M7hT5l7yrLuKSW79hfNVkOpraJjDQ2Ah6yfCJz6QAX7l+MuelIramcuI+KLqTdiM8jgW87iMl60baC7Fwp+3cz9nCNnzTEVHCieZGyK2rsdaqs7QGAymOeBqMdH+vq7UgMWeWls8h1XQShZr48O4g/DlTyq2a5cxOEffTO+LzUPtYvsPveN6iftNe5E3WUl6qGjPZffeWtjsTCaNtTA82HjgetTXk6Yvo1x7rv9Q=="
 }
