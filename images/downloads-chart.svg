@@ -31,42 +31,42 @@
 </style>
 <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f778ba" stop-opacity="0.35"/><stop offset="100%" stop-color="#f778ba" stop-opacity="0"/></linearGradient></defs>
 <text class="t-title" x="24" y="40">yunTV Release 下载量</text>
-<text class="t-sub" x="24" y="60">共 6 个版本 · 6 个安装包 · 数据来自 GitHub Releases API</text>
+<text class="t-sub" x="24" y="60">共 6 个版本 · 7 个安装包 · 数据来自 GitHub Releases API</text>
 <text class="t-label" x="876" y="20" text-anchor="end">总下载量</text>
-<text class="t-total" x="876" y="52" text-anchor="end">2,218</text>
+<text class="t-total" x="876" y="52" text-anchor="end">2,300</text>
 <text class="t-panel" x="24" y="96">累计下载量</text>
 <line class="grid" x1="70" y1="290.0" x2="876" y2="290.0"/>
 <text class="t-axis" x="60" y="293.5" text-anchor="end">0</text>
-<line class="grid" x1="70" y1="208.8" x2="876" y2="208.8" stroke-dasharray="3 3"/>
-<text class="t-axis" x="60" y="212.3" text-anchor="end">1,000</text>
-<line class="grid" x1="70" y1="127.7" x2="876" y2="127.7" stroke-dasharray="3 3"/>
-<text class="t-axis" x="60" y="131.2" text-anchor="end">2,000</text>
-<line class="grid" x1="70" y1="46.5" x2="876" y2="46.5" stroke-dasharray="3 3"/>
-<text class="t-axis" x="60" y="50.0" text-anchor="end">3,000</text>
-<path d="M 137.2 242.3 L 271.5 221.9 L 405.8 177.2 L 540.2 134.2 L 674.5 110.0 L 808.8 110.0 L 808.8 290 L 137.2 290 Z" fill="url(#area)"/>
-<path class="line" d="M 137.2 242.3 L 271.5 221.9 L 405.8 177.2 L 540.2 134.2 L 674.5 110.0 L 808.8 110.0"/>
-<circle class="dot" cx="137.2" cy="242.3" r="4"/>
-<circle class="dot" cx="271.5" cy="221.9" r="4"/>
-<circle class="dot" cx="405.8" cy="177.2" r="4"/>
-<circle class="dot" cx="540.2" cy="134.2" r="4"/>
-<circle class="dot" cx="674.5" cy="110.0" r="4"/>
+<line class="grid" x1="70" y1="211.7" x2="876" y2="211.7" stroke-dasharray="3 3"/>
+<text class="t-axis" x="60" y="215.2" text-anchor="end">1,000</text>
+<line class="grid" x1="70" y1="133.5" x2="876" y2="133.5" stroke-dasharray="3 3"/>
+<text class="t-axis" x="60" y="137.0" text-anchor="end">2,000</text>
+<line class="grid" x1="70" y1="55.2" x2="876" y2="55.2" stroke-dasharray="3 3"/>
+<text class="t-axis" x="60" y="58.7" text-anchor="end">3,000</text>
+<path d="M 137.2 243.9 L 271.5 224.3 L 405.8 181.1 L 540.2 139.7 L 674.5 116.2 L 808.8 110.0 L 808.8 290 L 137.2 290 Z" fill="url(#area)"/>
+<path class="line" d="M 137.2 243.9 L 271.5 224.3 L 405.8 181.1 L 540.2 139.7 L 674.5 116.2 L 808.8 110.0"/>
+<circle class="dot" cx="137.2" cy="243.9" r="4"/>
+<circle class="dot" cx="271.5" cy="224.3" r="4"/>
+<circle class="dot" cx="405.8" cy="181.1" r="4"/>
+<circle class="dot" cx="540.2" cy="139.7" r="4"/>
+<circle class="dot" cx="674.5" cy="116.2" r="4"/>
 <circle class="dot" cx="808.8" cy="110.0" r="4"/>
-<text class="t-halo" x="137.2" y="231.3" text-anchor="middle">588</text>
-<text class="t-val" x="137.2" y="231.3" text-anchor="middle">588</text>
-<text class="t-halo" x="271.5" y="210.9" text-anchor="middle">839</text>
-<text class="t-val" x="271.5" y="210.9" text-anchor="middle">839</text>
-<text class="t-halo" x="405.8" y="166.2" text-anchor="middle">1,390</text>
-<text class="t-val" x="405.8" y="166.2" text-anchor="middle">1,390</text>
-<text class="t-halo" x="540.2" y="123.2" text-anchor="middle">1,920</text>
-<text class="t-val" x="540.2" y="123.2" text-anchor="middle">1,920</text>
-<text class="t-halo" x="674.5" y="99.0" text-anchor="middle">2,218</text>
-<text class="t-val" x="674.5" y="99.0" text-anchor="middle">2,218</text>
-<text class="t-halo" x="808.8" y="99.0" text-anchor="middle">2,218</text>
-<text class="t-val" x="808.8" y="99.0" text-anchor="middle">2,218</text>
+<text class="t-halo" x="137.2" y="232.9" text-anchor="middle">589</text>
+<text class="t-val" x="137.2" y="232.9" text-anchor="middle">589</text>
+<text class="t-halo" x="271.5" y="213.3" text-anchor="middle">840</text>
+<text class="t-val" x="271.5" y="213.3" text-anchor="middle">840</text>
+<text class="t-halo" x="405.8" y="170.1" text-anchor="middle">1,391</text>
+<text class="t-val" x="405.8" y="170.1" text-anchor="middle">1,391</text>
+<text class="t-halo" x="540.2" y="128.7" text-anchor="middle">1,921</text>
+<text class="t-val" x="540.2" y="128.7" text-anchor="middle">1,921</text>
+<text class="t-halo" x="674.5" y="105.2" text-anchor="middle">2,221</text>
+<text class="t-val" x="674.5" y="105.2" text-anchor="middle">2,221</text>
+<text class="t-halo" x="808.8" y="99.0" text-anchor="middle">2,300</text>
+<text class="t-val" x="808.8" y="99.0" text-anchor="middle">2,300</text>
 <text class="t-panel" x="24" y="340">各版本下载量</text>
 <rect class="bar" x="111.2" y="356.0" width="52.0" height="48.0" rx="4"/>
-<text class="t-halo" x="137.2" y="350.0" text-anchor="middle">588</text>
-<text class="t-val" x="137.2" y="350.0" text-anchor="middle">588</text>
+<text class="t-halo" x="137.2" y="350.0" text-anchor="middle">589</text>
+<text class="t-val" x="137.2" y="350.0" text-anchor="middle">589</text>
 <text class="t-tag" x="137.2" y="422" text-anchor="middle">v20261110</text>
 <text class="t-axis" x="137.2" y="436" text-anchor="middle">11-10</text>
 <rect class="bar" x="245.5" y="383.5" width="52.0" height="20.5" rx="4"/>
@@ -74,23 +74,26 @@
 <text class="t-val" x="271.5" y="377.5" text-anchor="middle">251</text>
 <text class="t-tag" x="271.5" y="422" text-anchor="middle">v20261111</text>
 <text class="t-axis" x="271.5" y="436" text-anchor="middle">11-11</text>
-<rect class="bar" x="379.8" y="359.0" width="52.0" height="45.0" rx="4"/>
-<text class="t-halo" x="405.8" y="353.0" text-anchor="middle">551</text>
-<text class="t-val" x="405.8" y="353.0" text-anchor="middle">551</text>
+<rect class="bar" x="379.8" y="359.1" width="52.0" height="44.9" rx="4"/>
+<text class="t-halo" x="405.8" y="353.1" text-anchor="middle">551</text>
+<text class="t-val" x="405.8" y="353.1" text-anchor="middle">551</text>
 <text class="t-tag" x="405.8" y="422" text-anchor="middle">v20261112</text>
 <text class="t-axis" x="405.8" y="436" text-anchor="middle">11-12</text>
-<rect class="bar" x="514.2" y="360.7" width="52.0" height="43.3" rx="4"/>
-<text class="t-halo" x="540.2" y="354.7" text-anchor="middle">530</text>
-<text class="t-val" x="540.2" y="354.7" text-anchor="middle">530</text>
+<rect class="bar" x="514.2" y="360.8" width="52.0" height="43.2" rx="4"/>
+<text class="t-halo" x="540.2" y="354.8" text-anchor="middle">530</text>
+<text class="t-val" x="540.2" y="354.8" text-anchor="middle">530</text>
 <text class="t-tag" x="540.2" y="422" text-anchor="middle">v20261120</text>
 <text class="t-axis" x="540.2" y="436" text-anchor="middle">11-20</text>
-<rect class="bar" x="648.5" y="379.7" width="52.0" height="24.3" rx="4"/>
-<text class="t-halo" x="674.5" y="373.7" text-anchor="middle">298</text>
-<text class="t-val" x="674.5" y="373.7" text-anchor="middle">298</text>
+<rect class="bar" x="648.5" y="379.6" width="52.0" height="24.4" rx="4"/>
+<text class="t-halo" x="674.5" y="373.6" text-anchor="middle">300</text>
+<text class="t-val" x="674.5" y="373.6" text-anchor="middle">300</text>
 <text class="t-tag" x="674.5" y="422" text-anchor="middle">v20261127</text>
 <text class="t-axis" x="674.5" y="436" text-anchor="middle">11-27</text>
+<rect class="bar" x="782.8" y="397.6" width="52.0" height="6.4" rx="4"/>
+<text class="t-halo" x="808.8" y="391.6" text-anchor="middle">79</text>
+<text class="t-val" x="808.8" y="391.6" text-anchor="middle">79</text>
 <text class="t-tag" x="808.8" y="422" text-anchor="middle">v20261201</text>
 <text class="t-axis" x="808.8" y="436" text-anchor="middle">12-01</text>
-<text class="t-axis" x="24" y="460">更新于 2026-12-01</text>
+<text class="t-axis" x="24" y="460">更新于 2026-12-02</text>
 <text class="t-axis" x="876" y="460" text-anchor="end">yuntv</text>
 </svg>
