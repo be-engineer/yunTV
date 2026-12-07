@@ -1,10 +1,10 @@
 {
-  "versionCode": 20261201,
-  "versionName": "1.0.20261201_1501",
-  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261201/yunTV-release-20261201.apk",
-  "changelog": "改进失效记录处理方法,可以自动寻找替换成新播放源",
+  "versionCode": 20261207,
+  "versionName": "1.0.20261207_1149",
+  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261207/yunTV-release-20261207.apk",
+  "changelog": "加强稳定性，改进搜索算法",
   "force": false,
-  "md5": "f08d21b7bd7a40eb9bb60fe967493cc1",
-  "sha256": "40b0572cb6f5a52fab2add42770b63d8d6ba586801671b2161b07201cfeb29fb",
-  "sig": "IyG6pIG/aGKHtwIEzcsr8OM7CsQmGiJQO+gxE2s8Iv3DGer/UGds8VqO9ln3XdxR7thqmCgh6R12Ba2q8gusNcBb46cdYEy3hY7aNU/4+qxTK+M7hT5l7yrLuKSW79hfNVkOpraJjDQ2Ah6yfCJz6QAX7l+MuelIramcuI+KLqTdiM8jgW87iMl60baC7Fwp+3cz9nCNnzTEVHCieZGyK2rsdaqs7QGAymOeBqMdH+vq7UgMWeWls8h1XQShZr48O4g/DlTyq2a5cxOEffTO+LzUPtYvsPveN6iftNe5E3WUl6qGjPZffeWtjsTCaNtTA82HjgetTXk6Yvo1x7rv9Q=="
+  "md5": "632a5f7b02dfe35093510e780cb92a87",
+  "sha256": "9e4ce5bb8d550c120dbfb1f0c7eaff55d2d7e11f76c0c5bca28db0ea221f9eaf",
+  "sig": "ImreSfqm+Z7Z6IpLzOEhjCxDk7h/R+09sU18/gjDNeyxd7q66Su6ni1vLlZhYxvJM0lFXDkik9k0kKV7KCcsHlJ96on3j7+/isLLN08h9vE26NIX8XtVdzaIcacfyrVok+tnvj5HaE72vDd2dpr81zAGDZxtEQRsdDpnzjNUj/ocSLH+EOc2JYaj0APTB+/5c1E6fRPlzbTGGKz/Ud6dqc0tTM0zy3N+kWTOdT9WouJ4zx15u0DfXudXOSWS1V3eKrgydMzsmah+SKNHYAJFK8u70ENXGv+pUf/7x7Ek1QKkeEPNiIAXbOPqW1wxRYMLWqlbqqZfEliz5hJ6smAzbg=="
 }
