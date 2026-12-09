@@ -1,10 +1,10 @@
 {
-  "versionCode": 20261207,
-  "versionName": "1.0.20261207_1149",
-  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261207/yunTV-release-20261207.apk",
-  "changelog": "加强稳定性，改进搜索算法",
+  "versionCode": 20261209,
+  "versionName": "1.0.20261209_1625",
+  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261209/yunTV-debug-20261209.apk",
+  "changelog": "修正弹幕开关逻辑和换源续播问题",
   "force": false,
-  "md5": "632a5f7b02dfe35093510e780cb92a87",
-  "sha256": "9e4ce5bb8d550c120dbfb1f0c7eaff55d2d7e11f76c0c5bca28db0ea221f9eaf",
-  "sig": "ImreSfqm+Z7Z6IpLzOEhjCxDk7h/R+09sU18/gjDNeyxd7q66Su6ni1vLlZhYxvJM0lFXDkik9k0kKV7KCcsHlJ96on3j7+/isLLN08h9vE26NIX8XtVdzaIcacfyrVok+tnvj5HaE72vDd2dpr81zAGDZxtEQRsdDpnzjNUj/ocSLH+EOc2JYaj0APTB+/5c1E6fRPlzbTGGKz/Ud6dqc0tTM0zy3N+kWTOdT9WouJ4zx15u0DfXudXOSWS1V3eKrgydMzsmah+SKNHYAJFK8u70ENXGv+pUf/7x7Ek1QKkeEPNiIAXbOPqW1wxRYMLWqlbqqZfEliz5hJ6smAzbg=="
+  "md5": "e574391bb6f6749e32db972a9cef743b",
+  "sha256": "766768690678ba087c575d61716c8e296b7f2a1215bf2b553a446a36582d1f0e",
+  "sig": "O2gA1LzmN+GZ+YgPwXmH31LsHDICWrYjOcYKW9Wp8Inyo/iD2ldBYWdM7QII9Qg8mzFfIezRlp3QBcNMlAv1unTP6WIxk68r0wa5yTqXn/mnkbNY/pv1CtgxWGT90dbRJqnyhsC6Sge07QlhqsrZ40YgTNZG0eJ7IeAvY+xm9k1re1M0+ys6C2gRs2S32ZXPIsFucwE59GWm79ejcLlstqSlvLqh0y1OoM2nB6cHgcjmqbINWup5JoFZJebaUFqN6q8egGQ2e+txGB0A+keXEISR1LRLfbLAYupoLMClI7xKKzJpZer8TMf2elgMbpYTU7jTEKeJ/wSHDkE0WIf1NA=="
 }
