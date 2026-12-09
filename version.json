@@ -1,10 +1,10 @@
 {
   "versionCode": 20261209,
-  "versionName": "1.0.20261209_1625",
-  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261209/yunTV-debug-20261209.apk",
+  "versionName": "1.0.20261209_1655",
+  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261209/yunTV-release-20261209.apk",
   "changelog": "修正弹幕开关逻辑和换源续播问题",
   "force": false,
-  "md5": "e574391bb6f6749e32db972a9cef743b",
-  "sha256": "766768690678ba087c575d61716c8e296b7f2a1215bf2b553a446a36582d1f0e",
-  "sig": "O2gA1LzmN+GZ+YgPwXmH31LsHDICWrYjOcYKW9Wp8Inyo/iD2ldBYWdM7QII9Qg8mzFfIezRlp3QBcNMlAv1unTP6WIxk68r0wa5yTqXn/mnkbNY/pv1CtgxWGT90dbRJqnyhsC6Sge07QlhqsrZ40YgTNZG0eJ7IeAvY+xm9k1re1M0+ys6C2gRs2S32ZXPIsFucwE59GWm79ejcLlstqSlvLqh0y1OoM2nB6cHgcjmqbINWup5JoFZJebaUFqN6q8egGQ2e+txGB0A+keXEISR1LRLfbLAYupoLMClI7xKKzJpZer8TMf2elgMbpYTU7jTEKeJ/wSHDkE0WIf1NA=="
+  "md5": "cc6724741138f70b352e3060aea79296",
+  "sha256": "7bb7331400fcfa17db98467d5967ade47f1ade295298cd8cc7354f0505950adb",
+  "sig": "cW8ZMSzKGYLSjaTwvSwsyqERm0EnkFhN+GHksMMbil83g6ESUz3xOioeOdqXp+XrKPAVgFzxItD6tuwNmlK/Osm9mC20VmmYuyXZxDh7XGueemUPAgblXTtQkHMN/qmpsbqwPbEx/du4wKgmq3o0OzFfzLGM9pGdEF/bjeMKEFLzC6/w8mbdPZJ/MuuHwBRNd8DgMkHsncTwoLX9Bh0QBDrKGWxgoV70qGOP5b3k5kZi5w6s6oM9kUKc0mi4IhjiPhWx9HH4s6rxdnB14DW+vS9wzjFNq3lROwPtMJ2Hzs8s3kkQTQ3xDNWmcKi9X6O1wrMHREzIAHGMnofOx0PG5Q=="
 }
