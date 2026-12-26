@@ -1,10 +1,10 @@
 {
-  "versionCode": 20261214,
-  "versionName": "1.0.20261214_1718",
-  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261214/yunTV-release-20261214.apk",
-  "changelog": "修正更新窗口按钮问题",
+  "versionCode": 20261226,
+  "versionName": "1.0.20261226_1511",
+  "apkUrl": "https://github.com/be-engineer/yunTV/releases/download/v20261226/yunTV-release-20261226.apk",
+  "changelog": "修改详情页面控制逻辑和播放控制栏的超时时间",
   "force": false,
-  "md5": "d10e244dbb52b63aba73039099af2834",
-  "sha256": "3931e43b6ef468be800799fb3477245afbc31e2a2c33659ad3b90719f1499eaf",
-  "sig": "CvHmc0E6jHejk8P0+oie4a8sU78JBd0xfC9Vzs18WH/PkgPnuA617UWRc2/BWmh6F5eSQudox1A1oIqpp26Gba0H1Af/t5MHgfiLPFGApkjotFsJ1Y8Svr1Zbw1WurRHVRvAR9tlilMkRtPe0iLObgKUE8marGLBkqn8HOorNC9xlXi3qYrVFtXeiVfMtGze4kAigvs70raRxmWY+LN4qghB1g5Ti2trPafgra+306p9krMhiVWG1h01ivxIz8/nU54RBGfhEVa0UgFB1BmEcpYhH3aUwUrmvVnWLCQauOjL1ePPVmGBMZU9mIr7zyNXjgeymqgYFCUzB+VeFNi82w=="
+  "md5": "637af6b8b002c22b727e15a63081fbe1",
+  "sha256": "64357c45f25719423a330828b978b1ee2ce9420a32dcb76c869089279249785e",
+  "sig": "Gim1tkQ/z/mM85QeIrjcnCSqINp8yL/QqignR5LHXfJ8IPb5wI0Kzwq9Yfxgi/lYTUkAmxs1jiXYFgecA3aWh6f8A5EvCYFN2ikX7lVLmcQv/x4aV1A2rswCsc3xjnqGcAVkmu2v9s/hS7juitAFb444MOaN4Xj5+3v1G3pNeYivz30fzST8NtcI5f5QgiSETsdVKHnLZIfQzs3WXqvDEJ5pJ23KKe/5TWl9IImK66z0/pH3OtQ3PqO91HMOhcszqBE7ukDLj4oSK0kP4ag1sh8wO0x5t8+jbI2Rb6DVP5EN0eP0QrE8pZ6aq7l/QSftXW1t7dxQC+VcIvrDDp8VGA=="
 }
